@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primera Guerra Mundial | Proyecto</title>
+
+<style>
+:root {
+    --primario: #ff7e5f;
+    --secundario: #feb47b;
+    --oscuro: #2c3e50;
+    --claro: #fff8f0;
+}
+
+body { 
+    margin: 0; 
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    background: var(--claro); 
+    color: #333; 
+    scroll-behavior: smooth; 
+}
+
+header { 
+    background: linear-gradient(135deg, var(--primario), var(--secundario)); 
+    color: white; 
+    text-align: center; 
+    padding: 50px 20px; 
+}
+
+nav { 
+    background: var(--primario); 
+    padding: 10px; 
+    text-align: center; 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000; 
+}
+
+nav a { 
+    color: white; 
+    margin: 0 15px; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+
+section { 
+    padding: 40px; 
+    max-width: 900px; 
+    margin: 20px auto; 
+    opacity: 0; 
+    transform: translateY(30px); 
+    transition: all 0.8s ease; 
+}
+
+section.visible { opacity: 1; transform: translateY(0); }
+
+.card { 
+    background: white; 
+    padding: 30px; 
+    border-radius: 12px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+}
+
+h2 { 
+    color: var(--primario); 
+    border-bottom: 2px solid var(--secundario); 
+    padding-bottom: 10px; 
+}
+
+.img-box {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.img-box img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+.btn { 
+    display: inline-block; 
+    padding: 10px 20px; 
+    margin: 10px 0; 
+    border-radius: 20px; 
+    background: var(--primario); 
+    color: white; 
+    text-decoration: none; 
+    border: none; 
+    cursor: pointer; 
+    font-weight: bold;
+}
+
+#topBtn { 
+    position: fixed; 
+    bottom: 20px; 
+    right: 20px; 
+    display: none; 
+    background: var(--oscuro); 
+    color: white; 
+    border: none; 
+    padding: 15px; 
+    border-radius: 50%; 
+    cursor: pointer; 
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background: var(--primario);
+    color: white;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background: #fff0e6;
+}
+
+footer { 
+    background: var(--oscuro); 
+    color: white; 
+    text-align: center; 
+    padding: 30px; 
+    margin-top: 50px; 
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Primera Guerra Mundial</h1>
+<p>Conflicto Global 1914 - 1918</p>
+<button class="btn" onclick="alert('Dato: Participaron más de 70 millones de militares.')">Dato curioso</button>
+</header>
+
+<nav>
+<a href="#intro">Inicio</a>
+<a href="#caracteristicas">Características</a>
+<a href="#causas">Causas</a>
+<a href="#consecuencias">Consecuencias</a>
+<a href="#antecedentes">Antecedentes</a>
+<a href="#tabla">Tabla</a>
+</nav>
+
+<section id="intro" class="card">
+<h2>¿Qué fue?</h2>
+<p>Fue un conflicto armado a escala masiva que involucró a las principales potencias del mundo, divididas en dos bandos: la Triple Entente y la Triple Alianza.</p>
+<ul>
+<li><strong>Triple Entente:</strong> Francia, Gran Bretaña, Rusia (y más tarde EE.UU.).</li>
+<li><strong>Triple Alianza:</strong> Alemania, Austria-Hungría e Italia (quien luego cambió de bando).</li>
+</ul>
+<div class="img-box">
+<img src="img/intro.jpg" alt="Primera Guerra Mundial">
+</div>
+</section>
+
+<section id="caracteristicas" class="card">
+<h2>Características</h2>
+<ul>
+<li>Guerra de trincheras (combates largos y estancados)</li>
+<li>Uso de nuevas armas (gas tóxico, ametralladoras, tanques)</li>
+<li>Conflicto mundial</li>
+<li>Impacto humano</li>
+<li>Participación de civiles en la economía de guerra</li>
+</ul>
+<div class="img-box">
+<img src="img/caracteristicas.jpg" alt="Trincheras">
+</div>
+</section>
+
+<section id="causas" class="card">
+<h2>Causas Principales</h2>
+<ul>
+<li><strong>Nacionalismo:</strong> Tensiones en los Balcanes.</li>
+<li><strong>Imperialismo:</strong> Disputa por colonias en África.</li>
+<li><strong>Militarismo:</strong> Carrera armamentista entre potencias.</li>
+<li><strong>Detonante:</strong> Asesinato del Archiduque Francisco Fernando en Sarajevo.</li>
+</ul>
+<div class="img-box">
+<img src="img/causas.png" alt="Mapa de alianzas">
+</div>
+</section>
+
+<section id="consecuencias" class="card">
+<h2>Consecuencias</h2>
+<ul>
+<li>Redibujo del mapa europeo y caída de 4 imperios.</li>
+<li>Firma del <strong>Tratado de Versalles</strong>.</li>
+<li>Creación de la Sociedad de Naciones.</li>
+<li>Más de 16 millones de muertes (civiles y militares).</li>
+</ul>
+<div class="img-box">
+<img src="img/consecuencias.jpg" alt="Tratado de Versalles">
+</div>
+</section>
+
+<section id="antecedentes" class="card">
+<h2>Antecedentes</h2>
+<ul>
+<li>Guerra Franco-Prusiana (1870-1871).</li>
+<li>La "Paz Armada": un periodo de tensión sin guerra directa.</li>
+<li>Alianzas secretas defensivas entre países.</li>
+</ul>
+<div class="img-box">
+<img src="img/antecedentes.png" alt="Europa antes de la guerra">
+</div>
+</section>
+
+<section id="tabla" class="card">
+<h2>Resumen en tabla</h2>
+<table>
+<tr><th>Aspecto</th><th>Información</th></tr>
+<tr><td>Nombre</td><td>Primera Guerra Mundial</td></tr>
+<tr><td>Periodo</td><td>1914 - 1918</td></tr>
+<tr><td>Inicio</td><td>28 julio 1914</td></tr>
+<tr><td>Fin</td><td>11 noviembre 1918</td></tr>
+<tr><td>Causa</td><td>Asesinato del archiduque</td></tr>
+<tr><td>Bandos</td><td>Entente vs Alianza</td></tr>
+<tr><td>Consecuencias</td><td>Más de 16 millones de muertos</td></tr>
+<tr><td>Tratado</td><td>Versalles</td></tr>
+</table>
+</section>
+
+<button id="topBtn" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑</button>
+
+<footer>
+<p>Proyecto Elaborado por:</p>
+<p>Jhair Hernández Cañas | Carlos Eduardo de Jesús Gomes | Ángel David Gomes Varela</p>
+</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+const topBtn = document.getElementById("topBtn");
+
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add("visible");
+}
+});
+}, { threshold: 0.2 });
+
+sections.forEach(section => observer.observe(section));
+
+window.onscroll = () => {
+topBtn.style.display = window.scrollY > 300 ? "block" : "none";
+};
+</script>
+
+</body>
+</html>
